@@ -1,0 +1,15 @@
+{
+  "model": "Logistic Regression",
+  "threshold": 0.27,
+  "selection": "AP > Dummy, Brier <= Dummy; within 0.01 of best eligible AP, minimize Brier. MLP-B benchmark only.",
+  "cost_FP_assumption": 25000,
+  "cost_FN_assumption": 150000,
+  "capacity_aggregate_assumption": 0.28,
+  "seed": 42,
+  "test_seed": 202614,
+  "test_n": 500,
+  "oof_cost": 36350000,
+  "oof_alert_rate": 0.26,
+  "oof_recall": 0.5317073170731708,
+  "historical_test": "excluded; previously assessed P11–P13"
+}
